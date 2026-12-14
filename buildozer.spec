@@ -1,0 +1,23 @@
+[app]
+title = NetGuard
+package.name = netguard
+package.domain = org.netguard
+source.dir = .
+source.include_exts = py,png,jpg,kv,atlas,sql
+version = 1.0.0
+requirements = python3,cython==0.29.37,kivy==2.2.1
+orientation = portrait
+fullscreen = 0
+android.api = 35
+android.minapi = 24
+android.ndk_api = 24
+android.archs = arm64-v8a
+android.permissions = INTERNET,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CHANGE_WIFI_STATE,ACCESS_FINE_LOCATION,NEARBY_WIFI_DEVICES,POST_NOTIFICATIONS
+android.gradle_dependencies = androidx.core:core:1.13.1
+android.enable_androidx = True
+android.add_src = android/src
+android.add_resources = android_res
+p4a.hook = android/file_provider_hook.py
+android.accept_sdk_license = True
+android.build_tools_version = 35.0.0
+p4a.branch = v2024.01.21

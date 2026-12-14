@@ -1,0 +1,8 @@
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="netguard_external_reports"
+        path="Documents/NetGuard/" />
+    <files-path
+        name="netguard_private_reports"
+        path="reports/" />
+</paths>

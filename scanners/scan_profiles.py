@@ -1,0 +1,12 @@
+COMMON_PORTS = (21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 5432, 8080)
+WEB_PORTS = (80, 443, 8080, 8443)
+DATABASE_PORTS = (1433, 1521, 3306, 5432, 6379, 27017)
+REMOTE_PORTS = (22, 23, 3389, 5900)
+
+PROFILE_PORTS = {
+    "Common Ports": COMMON_PORTS,
+    "Web Services": WEB_PORTS,
+    "Database Services": DATABASE_PORTS,
+    "Remote Access": REMOTE_PORTS,
+    "Custom": (),
+}
